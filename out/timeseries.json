@@ -3274,7 +3274,72 @@
       "dnbr": -0.0456,
       "dnbr_class": "Unburned",
       "rdnbr": -65.8
+    },
+    {
+      "scene_id": "S2B_11SKD_20261214_0_L2A",
+      "date": "2026-12-14",
+      "datetime_utc": "2026-12-14T19:03:34Z",
+      "tile": "11SKD",
+      "cloud_pct": 0.0,
+      "site": {
+        "nbr": 0.5587,
+        "ndvi": 0.0479,
+        "ndsi": 0.3873
+      },
+      "grove": {
+        "nbr": 0.3205,
+        "ndvi": 0.0642,
+        "ndsi": 0.202
+      },
+      "control": {
+        "nbr": -0.5584,
+        "ndvi": 0.3441,
+        "ndsi": -0.8132
+      },
+      "delta": {
+        "nbr": 0.8789,
+        "ndvi": -0.2799,
+        "ndsi": 1.0152
+      },
+      "valid_frac": 1.0,
+      "reliable": true,
+      "dnbr": null,
+      "dnbr_class": null,
+      "rdnbr": null,
+      "note": "different MGRS tile from baseline (10SGJ) - not differenced"
+    },
+    {
+      "scene_id": "S2B_10SGJ_20261214_0_L2A",
+      "date": "2026-12-14",
+      "datetime_utc": "2026-12-14T19:03:35Z",
+      "tile": "10SGJ",
+      "cloud_pct": 0.0,
+      "site": {
+        "nbr": 0.5665,
+        "ndvi": 0.0919,
+        "ndsi": 0.3892
+      },
+      "grove": {
+        "nbr": 0.3069,
+        "ndvi": 0.0665,
+        "ndsi": 0.1886
+      },
+      "control": {
+        "nbr": -0.5482,
+        "ndvi": 0.3181,
+        "ndsi": -0.7932
+      },
+      "delta": {
+        "nbr": 0.8551,
+        "ndvi": -0.2516,
+        "ndsi": 0.9818
+      },
+      "valid_frac": 1.0,
+      "reliable": true,
+      "dnbr": -0.0858,
+      "dnbr_class": "Unburned",
+      "rdnbr": -123.8
     }
   ],
-  "updated_utc": "2026-12-14T02:21:36Z"
+  "updated_utc": "2026-12-15T08:23:23Z"
 }
