@@ -3600,7 +3600,105 @@
       "dnbr": -0.1452,
       "dnbr_class": "Enhanced regrowth, low",
       "rdnbr": -209.4
+    },
+    {
+      "scene_id": "S2A_10TGK_20261228_0_L2A",
+      "date": "2026-12-28",
+      "datetime_utc": "2026-12-28T18:53:20Z",
+      "tile": "10TGK",
+      "cloud_pct": 50.8,
+      "site": {
+        "nbr": null,
+        "ndvi": null,
+        "ndsi": null
+      },
+      "grove": {
+        "nbr": null,
+        "ndvi": null,
+        "ndsi": null
+      },
+      "control": {
+        "nbr": null,
+        "ndvi": null,
+        "ndsi": null
+      },
+      "delta": {
+        "nbr": null,
+        "ndvi": null,
+        "ndsi": null
+      },
+      "valid_frac": 0.0,
+      "reliable": false,
+      "dnbr": null,
+      "dnbr_class": null,
+      "rdnbr": null,
+      "note": "different MGRS tile from baseline (10SGJ) - not differenced"
+    },
+    {
+      "scene_id": "S2A_11SKD_20261228_0_L2A",
+      "date": "2026-12-28",
+      "datetime_utc": "2026-12-28T18:53:34Z",
+      "tile": "11SKD",
+      "cloud_pct": 31.2,
+      "site": {
+        "nbr": 0.6769,
+        "ndvi": 0.0406,
+        "ndsi": 0.5422
+      },
+      "grove": {
+        "nbr": 0.7341,
+        "ndvi": -0.0149,
+        "ndsi": 0.7523
+      },
+      "control": {
+        "nbr": 0.7263,
+        "ndvi": -0.0044,
+        "ndsi": 0.7439
+      },
+      "delta": {
+        "nbr": 0.0078,
+        "ndvi": -0.0105,
+        "ndsi": 0.0084
+      },
+      "valid_frac": 1.0,
+      "reliable": true,
+      "dnbr": null,
+      "dnbr_class": null,
+      "rdnbr": null,
+      "note": "different MGRS tile from baseline (10SGJ) - not differenced"
+    },
+    {
+      "scene_id": "S2A_10SGJ_20261228_0_L2A",
+      "date": "2026-12-28",
+      "datetime_utc": "2026-12-28T18:53:35Z",
+      "tile": "10SGJ",
+      "cloud_pct": 26.6,
+      "site": {
+        "nbr": 0.6489,
+        "ndvi": 0.0348,
+        "ndsi": 0.5833
+      },
+      "grove": {
+        "nbr": 0.7365,
+        "ndvi": -0.014,
+        "ndsi": 0.7545
+      },
+      "control": {
+        "nbr": 0.7262,
+        "ndvi": -0.0047,
+        "ndsi": 0.7464
+      },
+      "delta": {
+        "nbr": 0.0103,
+        "ndvi": -0.0093,
+        "ndsi": 0.0081
+      },
+      "valid_frac": 1.0,
+      "reliable": true,
+      "dnbr": -0.1682,
+      "dnbr_class": "Enhanced regrowth, low",
+      "rdnbr": -242.6
     }
   ],
-  "updated_utc": "2026-12-28T21:23:36Z"
+  "updated_utc": "2026-12-29T18:37:21Z"
 }
